@@ -12,7 +12,8 @@ Tóm tắt:
 - Bộ sách được phát hành với giấy phép "CC-NC-ND" nên không ai được quyền dịch hay phân phối lại
 - Tuy nhiên tác giả sẵn sàn cấp phép cho **từng nhóm/cá nhân** nếu họ muốn dịch, phải liên hệ trực tiếp với anh ấy 
 - Với điều kiện là không được kinh doanh bản dịch dưới bất kì hình thức nào
-- Và chúng ta phải cung cấp thông tin về repo đã được dịch cho tác giả biết 
+- Và chúng ta phải cung cấp thông tin về repo đã được dịch cho tác giả biết, tạo Pull Request về repo gốc của tác giả
 - Hoàn toàn không được thay đổi bất kì nội dung nào trong bản gốc
+- Nếu muốn bán bản dịch thì phải liên hệ với nhà xuất bản (O'Reilly) để làm việc
 
 Mình đã email cho tác giả và anh ấy đã confirm là chúng ta có thể dịch, cho nên ae cứ yên tâm nhé. :v: 
