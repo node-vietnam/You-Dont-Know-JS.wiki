@@ -10,7 +10,7 @@ On the other hand, if you'd like to make a commercial translation of the fully p
 
 Tóm tắt:
 - Bộ sách được phát hành với giấy phép "CC-NC-ND" nên không ai được quyền dịch hay phân phối lại
-- Tuy nhiên tác giả sẵn sàn cấp phép cho **từng nhóm/cá nhân** nếu họ muốn dịch, phải liên hệ trực tiếp với anh ấy 
+- Tuy nhiên tác giả sẵn sàng cấp phép cho **từng nhóm/cá nhân** nếu họ muốn dịch, phải liên hệ trực tiếp với anh ấy 
 - Với điều kiện là không được kinh doanh bản dịch dưới bất kì hình thức nào
 - Và chúng ta phải cung cấp thông tin về repo đã được dịch cho tác giả biết, tạo Pull Request về repo gốc của tác giả
 - Hoàn toàn không được thay đổi bất kì nội dung nào trong bản gốc
